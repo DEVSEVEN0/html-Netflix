@@ -1,0 +1,81 @@
+.bg {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background:url(https://i.ytimg.com/vi/u26nMTudQy8/maxresdefault.jpg) center/cover no-repeat;
+    z-index: -2;
+}
+.container {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 4%;
+}
+.logo {
+    font-size: 3rem;
+    font-weight: 900;
+    color: #e50914;
+}
+.signin {
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+main {
+    text-align: center;
+    padding: 0 10%;
+    margin-top: 10vh;
+}
+main h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: white;
+}
+main h3 {
+    font-size: 2rem;
+    font-weight: normal;
+    color: white;
+}
+p {
+    color: white;
+    font-weight: bold;
+}
+.email-form input {
+    padding: 20px;
+    width: 400px;
+    max-width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    border: 1px solid #666;
+    border-radius: 4px;
+    color: white;
+    font-size: 1.2rem;
+}
+.email-form {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.get-started {
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 18px 30px;
+    font-size: 1.8rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
